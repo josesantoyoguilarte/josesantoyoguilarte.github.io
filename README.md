@@ -41,8 +41,21 @@ Experience and Projects sections of `index.html`.
 
 ## Images
 
-Keep images web-sized before committing (hero ≈ 1920px wide, cards ≤ 800px),
+Keep images web-sized before committing (screenshots ≈ 1200px wide, headshot 600px),
 and use lowercase file names — GitHub Pages URLs are case-sensitive.
+
+## Security
+
+GitHub Pages can't send custom HTTP headers, so each page declares a
+Content-Security-Policy and Referrer-Policy via `<meta>` tags. Because of the
+CSP, **don't add inline `<script>` blocks, `onclick=` handlers or `style=""`
+attributes to `index.html` / `404.html`** — put code in `js/` and styles in
+`css/portfolio.css`. If you load a new CDN, add its origin to the CSP.
+
+Headers that have no `<meta>` equivalent (HSTS, X-Frame-Options,
+X-Content-Type-Options, Permissions-Policy) require a host that supports
+custom headers (e.g. Cloudflare Pages / Netlify `_headers`, or Cloudflare in
+front of a custom domain).
 
 ## Deployment
 

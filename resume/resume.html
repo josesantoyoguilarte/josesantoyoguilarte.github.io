@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jose Arturo Santoyo Guilarte - Resume</title>
+<title>José Arturo Santoyo Guilarte - Resume</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <style>
@@ -73,14 +75,14 @@
 
 <div class="print-bar no-print">
   Print-ready resume.
-  <button onclick="window.print()">Print / Save as PDF</button>
+  <button type="button" id="print-btn">Print / Save as PDF</button>
 </div>
 
 <div class="page">
 
   <header class="header">
     <div>
-      <h1>Jose Arturo Santoyo Guilarte</h1>
+      <h1>José Arturo Santoyo Guilarte</h1>
       <p class="subtitle">Software Engineer &amp; Systems Integrator &middot; Founder of ConsultAI &amp; Franc&eacute;s F&aacute;cil</p>
     </div>
     <div class="contact">
@@ -264,5 +266,6 @@
   </ul>
 
 </div>
+<script src="print.js"></script>
 </body>
 </html>

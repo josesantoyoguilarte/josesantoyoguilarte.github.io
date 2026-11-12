@@ -3,13 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jose Arturo Santoyo Guilarte - Software Engineer Portfolio</title>
-<meta name="description" content="Portfolio of Jose Arturo Santoyo Guilarte - Software Engineer & Systems Integrator (C#/.NET, Azure, DevOps) and founder of the AI-powered SaaS products ConsultAI and Francés Fácil.">
-<meta name="author" content="Jose Arturo Santoyo Guilarte">
-<meta name="theme-color" content="#0d6efd">
+<!--
+  Security: GitHub Pages cannot send custom HTTP headers, so the policies that
+  have an HTML equivalent are declared here. Keep inline <script>/<style> and
+  style="" attributes out of this page, or the CSP will block them.
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src 'self' https://cdn.jsdelivr.net https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>José Arturo Santoyo Guilarte - Software Engineer &amp; Systems Integrator</title>
+<meta name="description" content="Portfolio of José Arturo Santoyo Guilarte - Software Engineer & Systems Integrator (C#/.NET, Azure, DevOps) and founder of the AI-powered SaaS products ConsultAI and Francés Fácil.">
+<meta name="author" content="José Arturo Santoyo Guilarte">
+<meta name="theme-color" content="#0b1f41">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Jose Arturo Santoyo Guilarte - Portfolio">
-<meta property="og:description" content="Software Engineer & Systems Integrator - C#/.NET, Azure, DevOps & AI. Founder of ConsultAI & Francés Fácil.">
+<meta property="og:title" content="José Arturo Santoyo Guilarte - Software Engineer & Systems Integrator">
+<meta property="og:description" content="C#/.NET, Azure, DevOps & AI. Founder of ConsultAI & Francés Fácil.">
 <meta property="og:url" content="https://josesantoyoguilarte.github.io/">
 <meta property="og:image" content="https://josesantoyoguilarte.github.io/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,14 +29,14 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body data-bs-spy="scroll" data-bs-target="#mainNav" tabindex="0">
 
 <nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-dark">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="#home">JS<span class="text-accent">.</span></a>
+    <a class="navbar-brand fw-bold" href="#home">José Santoyo<span class="brand-dot">.</span></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -45,20 +52,29 @@
   </div>
 </nav>
 
-<header id="home" class="hero d-flex align-items-center text-center text-white">
+<header id="home" class="hero d-flex align-items-center text-white">
   <div class="container">
-    <p class="hero-eyebrow text-uppercase mb-2">Portfolio</p>
-    <h1 class="display-4 fw-bold mb-3">Jose Arturo Santoyo Guilarte</h1>
-    <p class="lead mb-4"><span class="visually-hidden">Software Engineer &amp; Systems Integrator &middot; Founder of ConsultAI &amp; Franc&eacute;s F&aacute;cil</span><span id="typed" aria-hidden="true"></span></p>
-    <div class="d-flex justify-content-center gap-2 flex-wrap">
-      <a href="#projects" class="btn btn-accent btn-lg">View Projects</a>
-      <a href="resume/Jose_Santoyo_Guilarte_Resume.pdf" class="btn btn-outline-light btn-lg" download>
-        <i class="bi bi-download me-1" aria-hidden="true"></i> Resume
-      </a>
+    <div class="row align-items-center g-5">
+      <div class="col-lg-4 order-lg-2 text-center">
+        <img src="img/headshot.jpg" class="headshot" width="300" height="300" alt="Portrait of José Arturo Santoyo Guilarte">
+      </div>
+      <div class="col-lg-8 order-lg-1 text-center text-lg-start">
+        <p class="hero-eyebrow mb-3"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i> Ottawa&ndash;Gatineau, Canada</p>
+        <h1 class="hero-name fw-bold mb-2">José Arturo Santoyo Guilarte</h1>
+        <p class="hero-role mb-3">Software Engineer &amp; Systems Integrator</p>
+        <p class="hero-tagline mb-4">I build and modernize enterprise .NET systems on Azure and Kubernetes at the City of Ottawa &mdash; and run two AI-powered SaaS products I founded: <a href="https://consultai.services" target="_blank" rel="noopener noreferrer">ConsultAI</a> and <a href="https://francesfacil.ca/" target="_blank" rel="noopener noreferrer">Franc&eacute;s F&aacute;cil</a>.</p>
+        <div class="d-flex justify-content-center justify-content-lg-start align-items-center gap-2 flex-wrap">
+          <a href="#projects" class="btn btn-accent btn-lg">View projects</a>
+          <a href="resume/Jose_Santoyo_Guilarte_Resume.pdf" class="btn btn-outline-light btn-lg" download>
+            <i class="bi bi-download me-1" aria-hidden="true"></i> Resume
+          </a>
+          <span class="d-inline-flex">
+            <a href="https://www.linkedin.com/in/jose-arturo-santoyo-guilarte-7a3ba466" class="hero-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/josesantoyoguilarte" class="hero-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="bi bi-github" aria-hidden="true"></i></a>
+          </span>
+        </div>
+      </div>
     </div>
-    <a href="#about" class="hero-scroll mt-5 d-inline-block" aria-label="Scroll to next section">
-      <i class="bi bi-chevron-double-down" aria-hidden="true"></i>
-    </a>
   </div>
 </header>
 
@@ -68,10 +84,9 @@
       <h2>About</h2>
       <div class="section-divider"></div>
     </div>
-    <div class="row align-items-center g-4">
+    <div class="row">
       <div class="col-lg-8 mx-auto text-center">
-        <p class="lead">I'm a Software Engineer and Systems Integrator based in the Ottawa / Gatineau area. For over five years at the City of Ottawa I've developed, modernized, and integrated enterprise applications on C# / .NET, Oracle, SQL Server, Azure, and Kubernetes.</p>
-        <p class="lead">Alongside that role, I independently architect, build, and run AI-powered SaaS products &mdash; <a href="https://consultai.services" target="_blank" rel="noopener noreferrer">ConsultAI</a> and <a href="https://francesfacil.ca/" target="_blank" rel="noopener noreferrer">Franc&eacute;s F&aacute;cil</a> &mdash; owning everything from architecture and LLM integration to billing and production deployment.</p>
+        <p class="lead">Computer Systems Engineer (Carleton University) with 8+ years across full-stack development, DevOps, and QA automation. I enjoy using modern technology and AI to build scalable applications, streamline business processes, and deliver practical solutions to complex problems.</p>
         <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
           <span class="badge tech-badge">C# / .NET 8</span>
           <span class="badge tech-badge">ASP.NET Core</span>
@@ -87,15 +102,13 @@
           <span class="badge tech-badge">Kubernetes (AKS)</span>
           <span class="badge tech-badge">CI/CD</span>
           <span class="badge tech-badge">xUnit / Playwright</span>
-          <span class="badge tech-badge">Git</span>
-          <span class="badge tech-badge">PowerShell</span>
         </div>
 
-        <p class="text-muted small mt-4 mb-2 text-uppercase" style="letter-spacing: 0.15em;">Languages</p>
+        <p class="label-caps text-muted small mt-4 mb-2">Languages</p>
         <div class="d-flex flex-wrap justify-content-center gap-2">
-          <span class="badge tech-badge">Spanish</span>
-          <span class="badge tech-badge">English</span>
-          <span class="badge tech-badge">French</span>
+          <span class="badge tech-badge">Spanish &middot; native</span>
+          <span class="badge tech-badge">English &middot; professional</span>
+          <span class="badge tech-badge">French &middot; working</span>
         </div>
       </div>
     </div>
@@ -108,164 +121,132 @@
       <h2>Projects</h2>
       <div class="section-divider"></div>
     </div>
+
     <div class="row g-4">
       <div class="col-lg-6">
-        <article class="card featured-card h-100 p-4 d-flex flex-column">
-          <div class="d-flex align-items-center gap-3 mb-3">
-            <span class="featured-icon" aria-hidden="true"><i class="bi bi-briefcase-fill"></i></span>
-            <div>
-              <p class="featured-label mb-1"><i class="bi bi-rocket-takeoff-fill me-1" aria-hidden="true"></i> Live SaaS &middot; Founder</p>
-              <h3 class="h4 mb-0">ConsultAI</h3>
-            </div>
-          </div>
-          <p class="mb-3"><em>An AI-assisted consulting platform that turns client documents and operational information into evidence-based assessments, prioritized recommendations, implementation plans, and professional proposals.</em></p>
-          <ul class="mb-3 ps-3 small">
-            <li>Provider-agnostic AI architecture supporting OpenAI, Azure OpenAI, Groq, and Ollama, with rule-based fallback.</li>
-            <li>Assessment workflows that analyze client documents, identify operational inefficiencies, detect conflicting information, and generate evidence-grounded recommendations.</li>
-            <li>Impact/effort prioritization, ROI and cost-savings estimates, and phased implementation roadmaps.</li>
-            <li>Automated multilingual consulting reports, PDFs, technical implementation briefs, and Statements of Work.</li>
-            <li>Containerized with Docker and deployed on DigitalOcean with CI, automated API testing, and security controls.</li>
-          </ul>
-          <div class="d-flex flex-wrap gap-1 mb-3">
-            <span class="badge tech-tag">C# / .NET 8</span>
-            <span class="badge tech-tag">ASP.NET Core</span>
-            <span class="badge tech-tag">EF Core</span>
-            <span class="badge tech-tag">React 18</span>
-            <span class="badge tech-tag">TypeScript</span>
-            <span class="badge tech-tag">PostgreSQL</span>
-            <span class="badge tech-tag">SQLite</span>
-            <span class="badge tech-tag">OpenAI</span>
-            <span class="badge tech-tag">Azure OpenAI</span>
-            <span class="badge tech-tag">Groq</span>
-            <span class="badge tech-tag">Ollama</span>
-            <span class="badge tech-tag">QuestPDF</span>
-            <span class="badge tech-tag">Docker</span>
-            <span class="badge tech-tag">DigitalOcean</span>
-          </div>
-          <a href="https://consultai.services" class="btn btn-sm btn-accent align-self-start mt-auto" target="_blank" rel="noopener noreferrer">
-            <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i> Visit consultai.services
+        <article class="card product-card h-100">
+          <a href="https://consultai.services" target="_blank" rel="noopener noreferrer" class="product-shot-link" tabindex="-1" aria-hidden="true">
+            <img src="img/consultai.jpg" class="product-shot" width="1200" height="675" alt="" loading="lazy">
           </a>
+          <div class="card-body p-4 d-flex flex-column">
+            <p class="featured-label mb-1"><i class="bi bi-rocket-takeoff-fill me-1" aria-hidden="true"></i> Live SaaS &middot; Founder</p>
+            <h3 class="h4 mb-2">ConsultAI</h3>
+            <p class="mb-3">AI-assisted consulting platform that turns client documents into evidence-based assessments, prioritized recommendations, and client-ready proposals.</p>
+            <ul class="mb-3 ps-3 small">
+              <li>Provider-agnostic AI layer (OpenAI, Azure OpenAI, Groq, Ollama) with rule-based fallback.</li>
+              <li>Impact/effort prioritization, ROI estimates, and phased implementation roadmaps.</li>
+              <li>Generates multilingual reports, PDFs, and Statements of Work automatically.</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="badge tech-tag">.NET 8</span>
+              <span class="badge tech-tag">React 18</span>
+              <span class="badge tech-tag">TypeScript</span>
+              <span class="badge tech-tag">EF Core</span>
+              <span class="badge tech-tag">PostgreSQL</span>
+              <span class="badge tech-tag">LLM APIs</span>
+              <span class="badge tech-tag">QuestPDF</span>
+              <span class="badge tech-tag">Docker</span>
+            </div>
+            <a href="https://consultai.services" class="btn btn-sm btn-accent align-self-start mt-auto" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i> Visit consultai.services
+            </a>
+          </div>
         </article>
       </div>
 
       <div class="col-lg-6">
-        <article class="card featured-card h-100 p-4 d-flex flex-column">
-          <div class="d-flex align-items-center gap-3 mb-3">
-            <span class="featured-icon" aria-hidden="true"><i class="bi bi-translate"></i></span>
-            <div>
-              <p class="featured-label mb-1"><i class="bi bi-rocket-takeoff-fill me-1" aria-hidden="true"></i> Live SaaS &middot; Founder</p>
-              <h3 class="h4 mb-0">Franc&eacute;s F&aacute;cil</h3>
-            </div>
-          </div>
-          <p class="mb-3"><em>An AI-powered platform that helps Spanish speakers learn French and prepare for the TEF Canada and TCF Canada language proficiency exams.</em></p>
-          <ul class="mb-3 ps-3 small">
-            <li>Structured learning modules covering grammar, reading, listening comprehension, and interactive exercises.</li>
-            <li>AI/LLM and speech API integration for personalized feedback, automated evaluations, and natural-voice audio.</li>
-            <li>TEF / TCF Canada exam preparation with practice assessments and AI-assisted feedback.</li>
-            <li>Subscription billing and premium access management with Stripe.</li>
-            <li>Deployed on DigitalOcean with continuous delivery, SEO optimization, and automated testing (xUnit + Playwright).</li>
-          </ul>
-          <div class="d-flex flex-wrap gap-1 mb-3">
-            <span class="badge tech-tag">C#</span>
-            <span class="badge tech-tag">ASP.NET Core</span>
-            <span class="badge tech-tag">EF Core</span>
-            <span class="badge tech-tag">PostgreSQL</span>
-            <span class="badge tech-tag">AI / LLM APIs</span>
-            <span class="badge tech-tag">Speech APIs</span>
-            <span class="badge tech-tag">Stripe</span>
-            <span class="badge tech-tag">xUnit</span>
-            <span class="badge tech-tag">Playwright</span>
-            <span class="badge tech-tag">DigitalOcean</span>
-          </div>
-          <a href="https://francesfacil.ca/" class="btn btn-sm btn-accent align-self-start mt-auto" target="_blank" rel="noopener noreferrer">
-            <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i> Visit francesfacil.ca
+        <article class="card product-card h-100">
+          <a href="https://francesfacil.ca/" target="_blank" rel="noopener noreferrer" class="product-shot-link" tabindex="-1" aria-hidden="true">
+            <img src="img/francesfacil.jpg" class="product-shot" width="1200" height="675" alt="" loading="lazy">
           </a>
+          <div class="card-body p-4 d-flex flex-column">
+            <p class="featured-label mb-1"><i class="bi bi-rocket-takeoff-fill me-1" aria-hidden="true"></i> Live SaaS &middot; Founder</p>
+            <h3 class="h4 mb-2">Franc&eacute;s F&aacute;cil</h3>
+            <p class="mb-3">AI-powered platform that helps Spanish speakers learn French, from A0 to C1, and prepare for the TEF / TCF Canada exams.</p>
+            <ul class="mb-3 ps-3 small">
+              <li>AI tutor and speech APIs for personalized feedback and natural-voice audio.</li>
+              <li>TEF / TCF Canada practice assessments with AI-assisted evaluation.</li>
+              <li>Stripe subscriptions, SEO, and xUnit + Playwright test suites.</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="badge tech-tag">ASP.NET Core</span>
+              <span class="badge tech-tag">EF Core</span>
+              <span class="badge tech-tag">PostgreSQL</span>
+              <span class="badge tech-tag">LLM APIs</span>
+              <span class="badge tech-tag">Speech APIs</span>
+              <span class="badge tech-tag">Stripe</span>
+              <span class="badge tech-tag">Playwright</span>
+              <span class="badge tech-tag">DigitalOcean</span>
+            </div>
+            <a href="https://francesfacil.ca/" class="btn btn-sm btn-accent align-self-start mt-auto" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i> Visit francesfacil.ca
+            </a>
+          </div>
         </article>
       </div>
 
       <div class="col-12">
-        <article class="card featured-card p-4 p-md-5">
+        <article class="card featured-card p-4">
           <div class="d-flex align-items-center gap-3 mb-3">
             <span class="featured-icon" aria-hidden="true"><i class="bi bi-music-note-beamed"></i></span>
             <div>
-              <p class="featured-label mb-1"><i class="bi bi-star-fill me-1" aria-hidden="true"></i> Personal project</p>
+              <p class="featured-label mb-1">Personal project</p>
               <h3 class="h4 mb-0">MixReady</h3>
             </div>
           </div>
-          <p class="mb-2"><em>An ASP.NET Core 8 web app that turns any song into a DJ-ready track.</em></p>
-          <p class="mb-3">MixReady uses a hybrid <strong>C# (NAudio)</strong> and <strong>Python (librosa + Demucs)</strong> pipeline to detect BPM, key, and song structure, separate stems, and synthesize beat-aligned intros that crossfade smoothly into the original mix &mdash; mimicking the workflow a professional DJ uses to prepare tracks for a set.</p>
-          <div class="row g-3 mb-3">
-            <div class="col-md-6">
-              <h4 class="h6 mb-2"><i class="bi bi-stars text-accent me-1" aria-hidden="true"></i>Highlights</h4>
-              <ul class="mb-0 ps-3 small">
-                <li>Smart intro generation with beat-aligned crossfades into the original track.</li>
-                <li>AI stem separation (drums, bass, vocals, other) with per-stem intro selection.</li>
-                <li>Interactive WaveSurfer.js waveform &mdash; click to pick extraction and song-start points, snapped server-side to the beat grid.</li>
-                <li>Auto-detection of BPM, musical key, and genre on upload.</li>
-                <li>Pitch and tempo shifting without artifacts.</li>
-              </ul>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <p class="mb-0">ASP.NET Core 8 web app that turns any song into a DJ-ready track. A hybrid C# (NAudio) and Python (librosa + Demucs) pipeline detects BPM, key, and song structure, separates stems, and synthesizes beat-aligned intros that crossfade into the original mix.</p>
             </div>
-            <div class="col-md-6">
-              <h4 class="h6 mb-2"><i class="bi bi-diagram-3 text-accent me-1" aria-hidden="true"></i>Architecture</h4>
-              <ul class="mb-0 ps-3 small">
-                <li>Clean separation between Razor Pages / Web API, domain services, audio helpers, and background jobs.</li>
-                <li>Resilient pipeline &mdash; every Python-powered feature has a pure-C# fallback (BPM, key, genre, drum isolation/patterns).</li>
-                <li>Redis-backed track metadata and async job state (intro generation, stem separation).</li>
-                <li>Containerized with Docker / docker-compose for a QA environment.</li>
+            <div class="col-lg-6">
+              <ul class="mb-3 ps-3 small">
+                <li>AI stem separation with per-stem intro selection on an interactive WaveSurfer.js waveform.</li>
+                <li>Every Python-powered feature has a pure-C# fallback for graceful degradation.</li>
+                <li>Redis-backed job state for async processing; containerized with Docker.</li>
               </ul>
+              <div class="d-flex flex-wrap gap-1">
+                <span class="badge tech-tag">.NET 8</span>
+                <span class="badge tech-tag">Razor Pages</span>
+                <span class="badge tech-tag">NAudio</span>
+                <span class="badge tech-tag">Python</span>
+                <span class="badge tech-tag">Demucs</span>
+                <span class="badge tech-tag">Redis</span>
+                <span class="badge tech-tag">Docker</span>
+              </div>
             </div>
-          </div>
-          <div class="d-flex flex-wrap gap-1 mb-0">
-            <span class="badge tech-tag">C# / .NET 8</span>
-            <span class="badge tech-tag">ASP.NET Core</span>
-            <span class="badge tech-tag">Razor Pages</span>
-            <span class="badge tech-tag">NAudio</span>
-            <span class="badge tech-tag">Python</span>
-            <span class="badge tech-tag">librosa</span>
-            <span class="badge tech-tag">Demucs</span>
-            <span class="badge tech-tag">Redis</span>
-            <span class="badge tech-tag">Docker</span>
-            <span class="badge tech-tag">WaveSurfer.js</span>
-            <span class="badge tech-tag">Bootstrap</span>
           </div>
         </article>
       </div>
+    </div>
 
-      <div class="col-md-6 col-lg-4">
-        <article class="card project-card h-100">
-          <img src="img/glossary-mobile.png" class="card-img-top card-img-contain" alt="Screenshot of the Medical Glossary mobile app" loading="lazy">
-          <div class="card-body d-flex flex-column">
-            <h3 class="h5 card-title">Medical Glossary App</h3>
-            <p class="card-text flex-grow-1">Mobile glossary application for medical terminology, built as a cross-platform reference tool.</p>
-            <a href="https://github.com/josesantoyoguilarte/Medical-Glossary-" class="btn btn-sm btn-outline-primary align-self-start" target="_blank" rel="noopener noreferrer" aria-label="Medical Glossary App on GitHub">
-              <i class="bi bi-github me-1" aria-hidden="true"></i> View on GitHub
-            </a>
+    <h3 class="h6 label-caps text-muted text-center mt-5 mb-3">Earlier work</h3>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <a class="card earlier-card h-100" href="https://github.com/josesantoyoguilarte/Medical-Glossary-" target="_blank" rel="noopener noreferrer">
+          <img src="img/glossary-mobile.png" class="earlier-img" alt="" loading="lazy">
+          <div class="card-body">
+            <h4 class="h6 mb-1">Medical Glossary App <i class="bi bi-github ms-1" aria-hidden="true"></i></h4>
+            <p class="small text-muted mb-0">Cross-platform mobile glossary of medical terminology.</p>
           </div>
-        </article>
+        </a>
       </div>
-      <div class="col-md-6 col-lg-4">
-        <article class="card project-card h-100">
-          <img src="img/flow_meter.jpeg" class="card-img-top" alt="Liquid flow meter hardware project" loading="lazy">
-          <div class="card-body d-flex flex-column">
-            <h3 class="h5 card-title">Liquid Flow Meter</h3>
-            <p class="card-text flex-grow-1">Embedded project measuring liquid flow rate using a sensor and microcontroller, with real-time data output.</p>
-            <a href="https://github.com/josesantoyoguilarte/Liquid_Flow_Meter" class="btn btn-sm btn-outline-primary align-self-start" target="_blank" rel="noopener noreferrer" aria-label="Liquid Flow Meter on GitHub">
-              <i class="bi bi-github me-1" aria-hidden="true"></i> View on GitHub
-            </a>
+      <div class="col-md-4">
+        <a class="card earlier-card h-100" href="https://github.com/josesantoyoguilarte/Liquid_Flow_Meter" target="_blank" rel="noopener noreferrer">
+          <img src="img/flow_meter.jpeg" class="earlier-img earlier-img-photo" alt="" loading="lazy">
+          <div class="card-body">
+            <h4 class="h6 mb-1">Liquid Flow Meter <i class="bi bi-github ms-1" aria-hidden="true"></i></h4>
+            <p class="small text-muted mb-0">Embedded sensor + microcontroller with real-time output.</p>
           </div>
-        </article>
+        </a>
       </div>
-      <div class="col-md-6 col-lg-4">
-        <article class="card project-card h-100">
-          <img src="img/elevator-state.png" class="card-img-top card-img-contain" alt="Elevator system state diagram from Rational Rose" loading="lazy">
-          <div class="card-body d-flex flex-column">
-            <h3 class="h5 card-title">Elevator System (Rational Rose)</h3>
-            <p class="card-text flex-grow-1">Real-time elevator system modelled and simulated in IBM Rational Rose RealTime using UML state machines.</p>
-            <a href="https://github.com/josesantoyoguilarte/Elevator-System-with-Rational-Rose" class="btn btn-sm btn-outline-primary align-self-start" target="_blank" rel="noopener noreferrer" aria-label="Elevator System on GitHub">
-              <i class="bi bi-github me-1" aria-hidden="true"></i> View on GitHub
-            </a>
+      <div class="col-md-4">
+        <a class="card earlier-card h-100" href="https://github.com/josesantoyoguilarte/Elevator-System-with-Rational-Rose" target="_blank" rel="noopener noreferrer">
+          <img src="img/elevator-state.png" class="earlier-img" alt="" loading="lazy">
+          <div class="card-body">
+            <h4 class="h6 mb-1">Elevator System <i class="bi bi-github ms-1" aria-hidden="true"></i></h4>
+            <p class="small text-muted mb-0">Real-time system modelled with UML state machines in Rational Rose RealTime.</p>
           </div>
-        </article>
+        </a>
       </div>
     </div>
     <p class="text-center mt-4 mb-0">
@@ -286,10 +267,9 @@
         <h3 class="h5 mb-1">Founder &amp; Full-Stack AI Software Engineer</h3>
         <p class="text-muted mb-2">ConsultAI &middot; Franc&eacute;s F&aacute;cil</p>
         <ul class="mb-0 ps-3">
-          <li>Founded, architected, and built two AI-powered SaaS products end to end: <a href="https://consultai.services" target="_blank" rel="noopener noreferrer">ConsultAI</a> (AI-assisted business consulting) and <a href="https://francesfacil.ca/" target="_blank" rel="noopener noreferrer">Franc&eacute;s F&aacute;cil</a> (French learning and TEF/TCF Canada exam prep for Spanish speakers).</li>
-          <li>Own the full software lifecycle &mdash; product concept, architecture, implementation, automated testing, billing, and production deployment.</li>
-          <li>Designed provider-agnostic LLM integrations (OpenAI, Azure OpenAI, Groq, Ollama) with rule-based fallbacks, plus speech API integration.</li>
-          <li>Run both products on DigitalOcean with Docker, continuous delivery, and xUnit / Playwright test suites.</li>
+          <li>Founded and built two AI-powered SaaS products end to end &mdash; architecture, implementation, testing, billing, and production deployment.</li>
+          <li>Designed provider-agnostic LLM integrations (OpenAI, Azure OpenAI, Groq, Ollama) with rule-based fallbacks.</li>
+          <li>Run both products on DigitalOcean with Docker, continuous delivery, and automated test suites.</li>
         </ul>
       </div>
       <div class="timeline-item">
@@ -297,12 +277,10 @@
         <h3 class="h5 mb-1">Intermediate Systems Developer / Integrator</h3>
         <p class="text-muted mb-2">City of Ottawa &middot; Contract, Full-time</p>
         <ul class="mb-3 ps-3">
-          <li>Develop, maintain, and enhance enterprise business applications supporting municipal operations using C#, ASP.NET Core, .NET Framework, .NET 8, and SQL-based technologies.</li>
-          <li>Contribute to application modernization initiatives, including database migrations, cloud integration, and improvements to legacy systems.</li>
-          <li>Work with Azure, Azure DevOps, Docker, Kubernetes (AKS), Azure Key Vault, and Application Insights for cloud deployment, configuration, and monitoring.</li>
-          <li>Develop and maintain CI/CD pipelines that automate builds, testing, and deployments across development and production environments.</li>
-          <li>Integrate applications with Oracle, SQL Server, LDAP / Active Directory, and internal enterprise systems.</li>
-          <li>Investigate and resolve production issues involving performance, authentication, database connectivity, deployment, and infrastructure configuration.</li>
+          <li>Develop and modernize enterprise applications supporting municipal operations with C#, ASP.NET Core, .NET 8, Oracle, and SQL Server.</li>
+          <li>Deploy and monitor on Azure with Azure DevOps, Docker, Kubernetes (AKS), Key Vault, and Application Insights.</li>
+          <li>Build CI/CD pipelines that automate builds, testing, and deployments across environments.</li>
+          <li>Integrate systems with LDAP / Active Directory and internal platforms; resolve production issues across auth, data, and infrastructure.</li>
         </ul>
 
         <div class="featured-project mt-3">
@@ -310,24 +288,20 @@
             <i class="bi bi-star-fill me-1" aria-hidden="true"></i> Featured project
           </p>
           <h4 class="h6 mb-1">Legacy .NET Modernization &rarr; Azure Kubernetes</h4>
-          <p class="mb-2">Led the modernization of a 15+ year old ASP.NET WebForms line-of-business application to a cloud-ready ASP.NET Core 8 solution deployed to Azure Kubernetes Service.</p>
+          <p class="mb-2">Led the modernization of a 15+ year old ASP.NET WebForms line-of-business application to ASP.NET Core 8 on Azure Kubernetes Service.</p>
           <ul class="mb-3 ps-3">
-            <li>Re-implemented the legacy app on .NET 8 with a clean layered architecture (Web / Data projects, repository pattern, strongly-typed view models).</li>
-            <li>Replaced commercial WebForms UI components with open-source equivalents (FullCalendar.js, Bootstrap), eliminating per-developer licensing costs while preserving feature parity.</li>
-            <li>Integrated Azure AD / OpenID Connect with a database-driven role allowlist and per-session active-role enforcement.</li>
-            <li>Containerized the app (multi-stage Dockerfile, non-root runtime) and authored Kubernetes manifests using a base + Dev/QA overlay structure with health probes, resource limits, and TLS ingress.</li>
-            <li>Built an Azure DevOps YAML pipeline for automated build and multi-environment delivery (Dev &rarr; QA).</li>
+            <li>Re-architected on .NET 8 with a layered design (repository pattern, strongly-typed view models).</li>
+            <li>Replaced commercial WebForms components with open-source equivalents, eliminating per-developer licensing costs.</li>
+            <li>Integrated Azure AD / OpenID Connect with a database-driven role allowlist.</li>
+            <li>Containerized the app and authored Kubernetes manifests (base + Dev/QA overlays, health probes, TLS ingress) with an Azure DevOps YAML pipeline.</li>
           </ul>
           <div class="d-flex flex-wrap gap-1">
-            <span class="badge tech-tag">C# / .NET 8</span>
-            <span class="badge tech-tag">ASP.NET Core</span>
+            <span class="badge tech-tag">.NET 8</span>
             <span class="badge tech-tag">Oracle</span>
             <span class="badge tech-tag">Azure AD / OIDC</span>
             <span class="badge tech-tag">Docker</span>
             <span class="badge tech-tag">Kubernetes (AKS)</span>
             <span class="badge tech-tag">Azure DevOps</span>
-            <span class="badge tech-tag">FullCalendar</span>
-            <span class="badge tech-tag">Bootstrap</span>
           </div>
         </div>
       </div>
@@ -336,23 +310,22 @@
         <h3 class="h5 mb-1">DevOps Specialist</h3>
         <p class="text-muted mb-2">Inteloom Incorporated</p>
         <ul class="mb-0 ps-3">
-          <li>Maintained and improved automation tooling, and advised on QA best practices.</li>
           <li>Built automated deployments using configuration management and CI/CD practices.</li>
-          <li>Prepared modules for production, including release procedures and knowledge-transfer documentation.</li>
-          <li>Deployed new modules, upgrades, and fixes to production; handled routine application maintenance and troubleshooting.</li>
+          <li>Maintained and improved automation tooling and advised the team on QA best practices.</li>
+          <li>Owned production releases &mdash; release procedures, deployments, fixes, and knowledge-transfer documentation.</li>
         </ul>
       </div>
       <div class="timeline-item">
         <span class="timeline-date">Jun 2017 &ndash; Jun 2018</span>
         <h3 class="h5 mb-1">Quality Assurance Engineer</h3>
         <p class="text-muted mb-2">Inteloom Incorporated</p>
-        <p class="mb-0">Participated in the QA process across Inteloom projects; built and maintained automated test suites using Selenium WebDriver and Protractor, applying behavior-driven development concepts.</p>
+        <p class="mb-0">Built and maintained automated test suites with Selenium WebDriver and Protractor using behavior-driven development.</p>
       </div>
       <div class="timeline-item">
         <span class="timeline-date">Feb 2017 &ndash; Oct 2017</span>
         <h3 class="h5 mb-1">Web Developer &amp; Business Analyst</h3>
         <p class="text-muted mb-2">The Handmade Bride</p>
-        <p class="mb-0">Designed and developed the company's e-commerce site, and handled regular updates and maintenance of the business website and online store.</p>
+        <p class="mb-0">Designed, built, and maintained the company's e-commerce site.</p>
       </div>
     </div>
   </div>
@@ -361,7 +334,7 @@
 <section id="education" class="py-5 bg-surface">
   <div class="container">
     <div class="section-title text-center mb-5">
-      <h2>Education, Certifications &amp; Volunteering</h2>
+      <h2>Education &amp; Volunteering</h2>
       <div class="section-divider"></div>
     </div>
     <div class="row g-4">
@@ -373,8 +346,8 @@
             <img src="img/coat_of_arms.png" alt="Carleton University coat of arms" width="64" height="64" loading="lazy">
             <div>
               <p class="mb-1 fw-semibold">B.Eng. in Computer Systems Engineering</p>
-              <p class="mb-1 text-muted">Carleton University - Ottawa</p>
-              <p class="mb-0 small text-muted">Department of Systems and Computer Engineering - 2011-2017</p>
+              <p class="mb-1 text-muted">Carleton University &middot; Ottawa</p>
+              <p class="mb-0 small text-muted">Department of Systems and Computer Engineering &middot; 2011&ndash;2017</p>
             </div>
           </div>
           <h4 class="h6 mt-4 mb-2"><i class="bi bi-patch-check-fill text-accent me-2" aria-hidden="true"></i>Certifications &amp; Courses</h4>
@@ -392,20 +365,20 @@
           <hr>
           <ul class="list-unstyled mb-0">
             <li class="mb-3">
-              <p class="mb-1 fw-semibold">VP External Affairs &mdash; H.O.L.A.S., Carleton University (Sep 2014 &ndash; Apr 2015)</p>
-              <p class="small text-muted mb-0">Coordinated communication with partner organizations, organized fundraising events for humanitarian programs in Latin America, and managed the H.O.L.A.S. website and social media.</p>
+              <p class="mb-1 fw-semibold">VP External Affairs &mdash; H.O.L.A.S., Carleton University <span class="text-muted fw-normal small">(2014&ndash;2015)</span></p>
+              <p class="small text-muted mb-0">Partner outreach, fundraising events for humanitarian programs in Latin America, website and social media.</p>
             </li>
             <li class="mb-3">
-              <p class="mb-1 fw-semibold">Spanish Teaching Assistant &mdash; Carleton University (Sep 2013 &ndash; Mar 2014)</p>
-              <p class="small text-muted mb-0">Taught Spanish to university students in individual and group format, facilitated oral/writing practice, and marked assignments and quizzes.</p>
+              <p class="mb-1 fw-semibold">Spanish Teaching Assistant &mdash; Carleton University <span class="text-muted fw-normal small">(2013&ndash;2014)</span></p>
+              <p class="small text-muted mb-0">Taught Spanish to university students in individual and group format.</p>
             </li>
             <li class="mb-3">
-              <p class="mb-1 fw-semibold">Sub-Coordinator &mdash; Inspira Youth Leadership Conference (2016)</p>
-              <p class="small text-muted mb-0">Managed the executive team, logistics, and resources for the volunteer staff.</p>
+              <p class="mb-1 fw-semibold">Sub-Coordinator &mdash; Inspira Youth Leadership Conference <span class="text-muted fw-normal small">(2016)</span></p>
+              <p class="small text-muted mb-0">Managed the executive team, logistics, and volunteer resources.</p>
             </li>
             <li>
-              <p class="mb-1 fw-semibold">Instructor &mdash; Virtual Ventures (2013)</p>
-              <p class="small text-muted mb-0">Assisted younger students in computer and robotics workshops.</p>
+              <p class="mb-1 fw-semibold">Instructor &mdash; Virtual Ventures <span class="text-muted fw-normal small">(2013)</span></p>
+              <p class="small text-muted mb-0">Computer and robotics workshops for younger students.</p>
             </li>
           </ul>
         </div>
@@ -424,7 +397,7 @@
       <div class="col-md-8 col-lg-6 text-center">
         <p class="lead mb-4">Open to opportunities and collaboration. The fastest way to reach me is by email or LinkedIn.</p>
         <ul class="list-unstyled contact-list mb-4">
-          <li><i class="bi bi-geo-alt-fill text-accent me-2" aria-hidden="true"></i>Ottawa / Gatineau, Canada</li>
+          <li><i class="bi bi-geo-alt-fill text-accent me-2" aria-hidden="true"></i>Ottawa&ndash;Gatineau, Canada</li>
           <li><i class="bi bi-envelope-fill text-accent me-2" aria-hidden="true"></i><a href="mailto:jarturo301286@gmail.com">jarturo301286@gmail.com</a></li>
         </ul>
         <ul class="list-inline social mb-4">
@@ -440,7 +413,7 @@
           </li>
         </ul>
         <a href="resume/Jose_Santoyo_Guilarte_Resume.pdf" class="btn btn-accent" download>
-          <i class="bi bi-download me-1" aria-hidden="true"></i> Download Resume
+          <i class="bi bi-download me-1" aria-hidden="true"></i> Download resume
         </a>
       </div>
     </div>
@@ -449,7 +422,7 @@
 
 <footer class="footer text-center py-4">
   <div class="container">
-    <p class="mb-1">&copy; <span id="year"></span> Jose Arturo Santoyo Guilarte</p>
+    <p class="mb-1">&copy; <span id="year"></span> José Arturo Santoyo Guilarte</p>
     <a href="#home" class="small">Back to top <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
   </div>
 </footer>
