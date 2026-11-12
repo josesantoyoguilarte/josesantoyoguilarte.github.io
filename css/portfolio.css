@@ -4,8 +4,11 @@
   --bg-surface: #f7f8fa;
   --text: #1d2433;
   --text-muted: #5b6478;
-  --accent: #0d6efd;
+  --accent: #0d6efd;          /* backgrounds behind white text */
   --accent-hover: #0a58ca;
+  --accent-fg: #0d6efd;       /* accent-coloured text and links */
+  --accent-fg-hover: #0a58ca;
+  --nav-h: 64px;
   --card-bg: #ffffff;
   --card-border: #e6e8ee;
   --hero-overlay: linear-gradient(135deg, rgba(13, 110, 253, 0.55), rgba(11, 31, 65, 0.65));
@@ -24,6 +27,26 @@
     --card-border: #262c37;
     --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.4);
     --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
+    /* Lighter blue so accent text keeps >= 4.5:1 contrast on dark surfaces */
+    --accent-fg: #6ea8fe;
+    --accent-fg-hover: #9ec5fe;
+
+    /* Bootstrap only switches its own palette via data-bs-theme, so point
+       its variables at ours (fixes .text-muted, body text, borders). */
+    --bs-body-color: var(--text);
+    --bs-body-bg: var(--bg);
+    --bs-secondary-color: var(--text-muted);
+    --bs-emphasis-color: #ffffff;
+    --bs-border-color: var(--card-border);
+    --bs-heading-color: var(--text);
+  }
+  .btn-outline-primary {
+    --bs-btn-color: var(--accent-fg);
+    --bs-btn-border-color: var(--accent-fg);
+    --bs-btn-hover-bg: var(--accent);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-active-bg: var(--accent-hover);
+    --bs-btn-active-border-color: var(--accent-hover);
   }
 }
 
@@ -33,15 +56,18 @@ body {
   font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   background-color: var(--bg);
   color: var(--text);
-  padding-top: 64px;
+  padding-top: var(--nav-h);
 }
+
+/* Keep section headings clear of the fixed navbar when jumping to anchors */
+section[id] { scroll-margin-top: var(--nav-h); }
 
 h1, h2, h3, h4, h5, h6 { font-weight: 600; letter-spacing: -0.01em; }
 
-a { color: var(--accent); text-decoration: none; }
-a:hover { color: var(--accent-hover); text-decoration: underline; }
+a { color: var(--accent-fg); text-decoration: none; }
+a:hover { color: var(--accent-fg-hover); text-decoration: underline; }
 
-.text-accent { color: var(--accent) !important; }
+.text-accent { color: var(--accent-fg) !important; }
 .bg-surface { background-color: var(--bg-surface) !important; }
 
 /* ===== Navbar ===== */
@@ -49,7 +75,11 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   background-color: rgba(11, 31, 65, 0.85);
   backdrop-filter: saturate(180%) blur(10px);
   -webkit-backdrop-filter: saturate(180%) blur(10px);
-  transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+#mainNav.scrolled {
+  background-color: rgba(11, 31, 65, 0.97);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
 }
 #mainNav .nav-link { color: rgba(255, 255, 255, 0.75); font-weight: 500; }
 #mainNav .nav-link:hover,
@@ -59,10 +89,11 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
 /* ===== Hero ===== */
 .hero {
   min-height: 100vh;
-  background: var(--hero-overlay), url("../img/home.JPG") center/cover no-repeat;
+  min-height: 100svh; /* avoids jump when mobile browser bars show/hide */
+  background: var(--hero-overlay), url("../img/hero.jpg") center/cover no-repeat;
   background-color: var(--hero-bg);
-  margin-top: -64px;
-  padding-top: 64px;
+  margin-top: calc(-1 * var(--nav-h));
+  padding-top: var(--nav-h);
   position: relative;
 }
 .hero-eyebrow {
@@ -128,6 +159,13 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   object-fit: cover;
   background-color: var(--bg-surface);
 }
+/* Screenshots and diagrams: show the whole image instead of cropping it */
+.project-card .card-img-contain {
+  object-fit: contain;
+  padding: 0.75rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--card-border);
+}
 
 /* ===== Badges ===== */
 .tech-badge {
@@ -167,7 +205,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.05em;
-  color: var(--accent);
+  color: var(--accent-fg);
   text-transform: uppercase;
   margin-bottom: 0.35rem;
 }
@@ -185,7 +223,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .tech-tag {
   background-color: var(--card-bg);
@@ -219,7 +257,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
 /* ===== Contact ===== */
 .contact-list li { margin-bottom: 0.5rem; font-size: 1.05rem; }
 .contact-list a { color: var(--text); }
-.contact-list a:hover { color: var(--accent); }
+.contact-list a:hover { color: var(--accent-fg); }
 
 .social a {
   display: inline-flex;
@@ -248,10 +286,23 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   border-top: 1px solid var(--card-border);
 }
 .footer a { color: var(--text-muted); }
-.footer a:hover { color: var(--accent); }
+.footer a:hover { color: var(--accent-fg); }
 
 /* ===== Responsive tweaks ===== */
 @media (max-width: 576px) {
   .hero h1 { font-size: 2rem; }
+  .hero .lead { min-height: 3.2em; } /* room for long phrases that wrap */
   .section-title h2 { font-size: 1.75rem; }
+}
+
+/* ===== Reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-scroll { animation: none; }
+  #typed { border-right: 0; }
+  .project-card,
+  .social a,
+  #mainNav { transition: none; }
+  .project-card:hover,
+  .social a:hover { transform: none; }
 }

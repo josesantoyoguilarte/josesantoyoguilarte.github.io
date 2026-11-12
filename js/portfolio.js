@@ -9,16 +9,20 @@
   var typedEl = document.getElementById("typed");
   if (typedEl) {
     var phrases = [
-      "Systems Developer / Integrator",
-      "Software Engineer",
-      "DevOps & Automation",
-      "QA Automation",
+      "Software Engineer & Systems Integrator",
+      "Founder of ConsultAI & Francés Fácil",
+      "C# / .NET · Azure · DevOps",
+      "AI / LLM Integration",
       "Full-stack Developer",
       "Bienvenido \u00b7 Bienvenue \u00b7 Welcome"
     ];
     var pi = 0, ci = 0, deleting = false;
+    var reduceMotion = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     function tick() {
+      // Don't burn timers while the tab is in the background
+      if (document.hidden) return setTimeout(tick, 500);
       var current = phrases[pi];
       if (!deleting) {
         ci++;
@@ -37,7 +41,9 @@
       }
       setTimeout(tick, deleting ? 40 : 80);
     }
-    tick();
+
+    if (reduceMotion) typedEl.textContent = phrases[0];
+    else tick();
   }
 
   // Auto-collapse mobile nav after clicking a link
