@@ -55,9 +55,11 @@
   .featured .label { font-size: 8.5pt; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); font-weight: 600; }
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 
+  /* Page margins (not padding) so page 2 also starts clear of the paper edge */
+  @page { size: letter; margin: 0.25in 0 0.15in; }
   @media print {
     html, body { background: #fff; font-size: 10pt; }
-    .page { box-shadow: none; margin: 0; padding: 0.4in 0.55in; max-width: none; }
+    .page { box-shadow: none; margin: 0; padding: 0 0.55in; max-width: none; }
     a { color: var(--text); }
     .no-print { display: none !important; }
   }
@@ -83,7 +85,7 @@
   <header class="header">
     <div>
       <h1>José Arturo Santoyo Guilarte</h1>
-      <p class="subtitle">Software Engineer &amp; Systems Integrator &middot; Founder of ConsultAI &amp; Franc&eacute;s F&aacute;cil</p>
+      <p class="subtitle">Software Engineer &amp; Systems Integrator &middot; Founder of ConsultAI, Franc&eacute;s F&aacute;cil &amp; BoothAway</p>
     </div>
     <div class="contact">
       Ottawa / Gatineau, Canada<br>
@@ -99,19 +101,19 @@
     development, DevOps, and QA automation, including over five years developing, modernizing,
     and integrating enterprise applications for the City of Ottawa (C# / .NET 8, Oracle,
     SQL Server, Azure, AKS). Alongside that role, I independently architect, build, and run
-    AI-powered SaaS products &mdash; ConsultAI and Franc&eacute;s F&aacute;cil &mdash; owning
+    AI-powered products &mdash; ConsultAI, Franc&eacute;s F&aacute;cil, and BoothAway &mdash; owning
     the full lifecycle from architecture and LLM integration to billing and production deployment.
   </p>
 
   <h2>Skills</h2>
   <dl class="skills-grid">
     <dt>Languages</dt>           <dd>C#, TypeScript, JavaScript, Python, T-SQL, PL/SQL, PowerShell, Bash, HTML, CSS</dd>
-    <dt>Frameworks</dt>          <dd>ASP.NET Core 8, Entity Framework Core, React 18, ASP.NET MVC, Razor Pages, ASP.NET WebForms, Bootstrap</dd>
-    <dt>AI / LLM</dt>            <dd>OpenAI, Azure OpenAI, Groq, Ollama, speech APIs, provider-agnostic LLM architecture</dd>
+    <dt>Frameworks</dt>          <dd>ASP.NET Core 8 / 10, Entity Framework Core, React 18 / 19, Capacitor, ASP.NET MVC, Razor Pages, ASP.NET WebForms, Bootstrap</dd>
+    <dt>AI / LLM</dt>            <dd>OpenAI, Azure OpenAI, Anthropic Claude, Groq, Ollama, vision and speech APIs, provider-agnostic LLM architecture</dd>
     <dt>Cloud &amp; DevOps</dt>  <dd>Azure (AKS, Azure AD / OIDC, Key Vault, Application Insights), Azure DevOps Pipelines, DigitalOcean, Docker, Kubernetes, IIS, CI/CD, Git</dd>
     <dt>Data</dt>                <dd>Oracle, SQL Server, PostgreSQL, SQLite, Redis</dd>
     <dt>QA / Testing</dt>        <dd>xUnit, Playwright, Selenium WebDriver, Protractor, BDD</dd>
-    <dt>Integrations</dt>        <dd>Stripe, LDAP / Active Directory, QuestPDF, NAudio, librosa, Demucs</dd>
+    <dt>Integrations</dt>        <dd>Stripe, Instagram Graph API, Ticketmaster API, LDAP / Active Directory, QuestPDF, NAudio, librosa, Demucs</dd>
     <dt>Spoken languages</dt>    <dd>Spanish (native), English (full professional), French (limited working)</dd>
   </dl>
 
@@ -121,11 +123,11 @@
     <h3>Founder &amp; Full-Stack AI Software Engineer</h3>
     <span class="when">Sep 2026 &ndash; Present</span>
   </div>
-  <p class="company">ConsultAI (consultai.services) &middot; Franc&eacute;s F&aacute;cil (francesfacil.ca)</p>
+  <p class="company">ConsultAI (consultai.services) &middot; Franc&eacute;s F&aacute;cil (francesfacil.ca) &middot; BoothAway (boothawaydj.com)</p>
   <ul>
-    <li>Founded, architected, and built two AI-powered SaaS products end to end, owning product concept, architecture, implementation, testing, billing, and production deployment.</li>
-    <li>Designed provider-agnostic LLM integrations (OpenAI, Azure OpenAI, Groq, Ollama) with rule-based fallbacks, plus speech API integration for natural-voice audio.</li>
-    <li>Deployed both products on DigitalOcean with Docker, continuous delivery, and automated xUnit / Playwright / API test suites.</li>
+    <li>Founded, architected, and built three AI-powered products end to end, owning product concept, architecture, implementation, testing, billing, and production deployment.</li>
+    <li>Designed provider-agnostic LLM integrations (OpenAI, Azure OpenAI, Claude, Groq, Ollama) with rule-based fallbacks, plus vision models that read event flyers and speech APIs for natural-voice audio.</li>
+    <li>Deployed all three products on DigitalOcean with Docker, continuous delivery, and automated xUnit / Playwright / API test suites.</li>
   </ul>
 
   <div class="role-line" style="margin-top:14px;">
@@ -188,6 +190,21 @@
   </ul>
 
   <h2>Products &amp; Selected Projects</h2>
+
+  <div class="featured">
+    <p class="label">Live app &middot; Founder</p>
+    <p style="margin:2px 0 4px;"><strong>BoothAway</strong> &mdash; <a href="https://boothawaydj.com">boothawaydj.com</a> &mdash; Nightlife guide and global social network for DJs.</p>
+    <p>Fans find parties and club nights in their city; traveling DJs request guest sets, meetups, or paid gigs from local hosts. 4,000+ event listings.</p>
+    <ul>
+      <li>AI event pipeline: vision LLMs (Claude, Groq) turn flyers and Instagram posts into structured listings, alongside venue calendars and Ticketmaster.</li>
+      <li>Booking workflow with capacity enforced by PostgreSQL row locks and optimistic concurrency, so simultaneous approvals can't overfill a night.</li>
+      <li>One React codebase for the web and Capacitor iOS / Android builds, in six languages including right-to-left Arabic.</li>
+      <li>Automated xUnit, API end-to-end, and Playwright UI tests with axe accessibility checks.</li>
+    </ul>
+    <div>
+      <span class="tag">C# / .NET 10</span><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Claude API</span><span class="tag">Groq</span><span class="tag">Instagram Graph API</span><span class="tag">Capacitor</span><span class="tag">Docker</span><span class="tag">DigitalOcean</span>
+    </div>
+  </div>
 
   <div class="featured">
     <p class="label">Live SaaS &middot; Founder</p>

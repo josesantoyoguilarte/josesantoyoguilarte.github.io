@@ -208,6 +208,16 @@ a:hover { color: var(--accent-fg-hover); text-decoration: underline; }
 }
 .product-shot-link:hover .product-shot { transform: scale(1.02); }
 
+/* Wide product card: portrait poster beside the text on desktop. Stacked on
+   smaller screens, where the 16:9 crop is moved down to show the devices. */
+.product-shot-side { object-position: 50% 67%; }
+@media (min-width: 992px) {
+  .product-shot-link-side { position: relative; height: 100%; border-bottom: 0; border-right: 1px solid var(--card-border); }
+  /* Keeps the column tall enough for the poster, so its text is never cropped */
+  .product-shot-link-side::before { content: ""; display: block; padding-top: 112%; }
+  .product-shot-side { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; object-position: center; }
+}
+
 /* Earlier work: compact clickable cards */
 .earlier-card {
   overflow: hidden;
